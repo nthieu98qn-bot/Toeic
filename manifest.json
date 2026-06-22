@@ -1,6 +1,6 @@
 {
-  "name": "TOEIC 600 Flashcard",
-  "short_name": "TOEIC 600",
+  "name": "TOEIC Flashcard by Nguyễn Trọng Hiếu",
+  "short_name": "TOEIC ",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f3f6fb",
